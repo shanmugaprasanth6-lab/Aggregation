@@ -1,0 +1,13 @@
+Create a College Table in a DB, include columns like Std_RollNo,Std_Name,Std_Subject,Std_Marks. Write SQL Command to display the details of marks based on the Std_Subject.
+
+show databases;
+create database clg;
+use clg;
+create table collage(Std_roll_no int,std_name varchar(20),subject varchar(20), Marks int);
+insert into collage values (1,"vinay","tamil",90),(2,"ajith","english",95),(3,"arun","maths",85),(4,"karthik","sci",92),(5,"naveen","ss",75);
+
+select subject,Marks from collage;
+
+For the above table write query to get the Maximum mark from each subject based on group by Subject.
+
+select subject,max(Marks) as Max_mark_Sub from collage group by subject;
